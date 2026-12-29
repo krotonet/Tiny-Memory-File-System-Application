@@ -20,7 +20,7 @@ An in-memory file system application built in C# with a Windows Forms GUI. It st
 
 ## Project structure
 
-- `TinyMemFS.cs` - The in-memory file system implementation, including encryption and decryption.
-- `Form1.cs` - The WinForms user interface.
-- `Program.cs` - Application entry point.
-- `Tiny-Memory-File-System-Application.csproj` - Project file.
+- `TinyMemFSApp/TinyMemFS.cs` - The in-memory file system implementation, including encryption and decryption.
+- `TinyMemFSApp/Form1.cs` - The WinForms user interface.
+- `TinyMemFSApp/Program.cs` - Application entry point.
+- `TinyMemFSApp/TinyMemFSApp.csproj` - Project file.
