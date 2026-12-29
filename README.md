@@ -1,24 +1,26 @@
 # Tiny Memory File System Application
-This project implements an in-memory shared spreadsheet system in C#, enabling multiple users to collaborate effectively.
-The system ensures robust thread safety through advanced synchronization techniques such as mutex and semaphores.
+
+An in-memory file system application built in C# with a Windows Forms GUI. It stores files in memory and supports adding, removing, listing, saving, and encrypting/decrypting files, using .NET cryptography and concurrent collections.
 
 ## Features
 
-- **Concurrency:** Supports concurrent operations by multiple users.
-- **Synchronization:** Utilizes mutex and semaphores to manage access and ensure thread safety.
-- **Stress Testing:** Includes a console application simulator for stress testing the system under various concurrent scenarios.
-- **Graphical User Interface:** Offers a user-friendly GUI for intuitive cell manipulation and comprehensive display features.
+- **In-memory file storage:** Files are held in memory in a concurrent dictionary.
+- **Graphical user interface:** A WinForms GUI for working with the in-memory files.
+- **Encryption and decryption:** Files can be encrypted and decrypted with a password using .NET cryptography (AES with PBKDF2 key derivation).
+- **Save to disk:** A stored file can be saved back to a local path.
 
 ## Usage
 
-1. **Adding and Removing Files:** Users can add and remove files from the system.
-2. **Listing Files:** The system provides a list of all files currently in the system.
-3. **Saving Files to Disk:** Users can save files from the system to disk.
-4. **Encryption:** Supports encryption of all files in the system.
-5. **Decryption:** Allows decryption of all encrypted files in the system.
+1. **Add a File:** Click "Add File" to select a file from your local system and add it to the in-memory file system.
+2. **Remove a File:** Select a file from the list and click "Remove File" to delete it from the in-memory file system.
+3. **List Files:** Click "List Files" to display all files currently stored in the in-memory file system.
+4. **Encrypt a File:** Select a file, enter a password, and click "Encrypt File" to encrypt it.
+5. **Decrypt a File:** Select an encrypted file, enter the password used for encryption, and click "Decrypt File" to decrypt it.
+6. **Save a File:** Select a file and click "Save File" to save it to a location on your local system.
 
-## Getting Started
+## Project structure
 
-To use the system, simply download and run the provided executable. The GUI provides easy access to all features, while the console application simulator can be used for stress testing.
-
-![image](https://github.com/krotonet/Shareable-Spreadsheet/assets/85673795/845c3aa5-28e8-4940-9ba5-c512036e41af)
+- `TinyMemFS.cs` - The in-memory file system implementation, including encryption and decryption.
+- `Form1.cs` - The WinForms user interface.
+- `Program.cs` - Application entry point.
+- `Tiny-Memory-File-System-Application.csproj` - Project file.
